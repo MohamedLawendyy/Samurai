@@ -1,0 +1,250 @@
+[
+	{
+		"file": "E:\\Unreal\\Projects\\Samurai\\Source\\Samurai\\Private\\AnimNotifyState_MeleeAttack.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\18\\Insiders\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@E:\\Unreal\\Projects\\Samurai\\.vscode\\compileCommands_Default\\Samurai.1.rsp"
+		],
+		"directory": "E:\\Unreal\\UE_5.7\\Engine\\Source"
+	},
+	{
+		"file": "E:\\Unreal\\Projects\\Samurai\\Source\\Samurai\\Private\\AnimNotify_MeleeHit.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\18\\Insiders\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@E:\\Unreal\\Projects\\Samurai\\.vscode\\compileCommands_Default\\Samurai.1.rsp"
+		],
+		"directory": "E:\\Unreal\\UE_5.7\\Engine\\Source"
+	},
+	{
+		"file": "E:\\Unreal\\Projects\\Samurai\\Source\\Samurai\\Private\\BTTask_PerformMeleeAttack.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\18\\Insiders\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@E:\\Unreal\\Projects\\Samurai\\.vscode\\compileCommands_Default\\Samurai.1.rsp"
+		],
+		"directory": "E:\\Unreal\\UE_5.7\\Engine\\Source"
+	},
+	{
+		"file": "E:\\Unreal\\Projects\\Samurai\\Source\\Samurai\\Private\\BaseCharacter.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\18\\Insiders\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@E:\\Unreal\\Projects\\Samurai\\.vscode\\compileCommands_Default\\Samurai.1.rsp"
+		],
+		"directory": "E:\\Unreal\\UE_5.7\\Engine\\Source"
+	},
+	{
+		"file": "E:\\Unreal\\Projects\\Samurai\\Source\\Samurai\\Private\\EnemyCharacter.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\18\\Insiders\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@E:\\Unreal\\Projects\\Samurai\\.vscode\\compileCommands_Default\\Samurai.1.rsp"
+		],
+		"directory": "E:\\Unreal\\UE_5.7\\Engine\\Source"
+	},
+	{
+		"file": "E:\\Unreal\\Projects\\Samurai\\Source\\Samurai\\Private\\MainMenuGameMode.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\18\\Insiders\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@E:\\Unreal\\Projects\\Samurai\\.vscode\\compileCommands_Default\\Samurai.1.rsp"
+		],
+		"directory": "E:\\Unreal\\UE_5.7\\Engine\\Source"
+	},
+	{
+		"file": "E:\\Unreal\\Projects\\Samurai\\Source\\Samurai\\Private\\PlayerCharacter.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\18\\Insiders\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@E:\\Unreal\\Projects\\Samurai\\.vscode\\compileCommands_Default\\Samurai.1.rsp"
+		],
+		"directory": "E:\\Unreal\\UE_5.7\\Engine\\Source"
+	},
+	{
+		"file": "E:\\Unreal\\Projects\\Samurai\\Source\\Samurai\\Private\\PotionPack.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\18\\Insiders\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@E:\\Unreal\\Projects\\Samurai\\.vscode\\compileCommands_Default\\Samurai.1.rsp"
+		],
+		"directory": "E:\\Unreal\\UE_5.7\\Engine\\Source"
+	},
+	{
+		"file": "E:\\Unreal\\Projects\\Samurai\\Source\\Samurai\\Private\\PotionSpawner.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\18\\Insiders\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@E:\\Unreal\\Projects\\Samurai\\.vscode\\compileCommands_Default\\Samurai.1.rsp"
+		],
+		"directory": "E:\\Unreal\\UE_5.7\\Engine\\Source"
+	},
+	{
+		"file": "E:\\Unreal\\Projects\\Samurai\\Source\\Samurai\\Private\\SamuraiAIController.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\18\\Insiders\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@E:\\Unreal\\Projects\\Samurai\\.vscode\\compileCommands_Default\\Samurai.1.rsp"
+		],
+		"directory": "E:\\Unreal\\UE_5.7\\Engine\\Source"
+	},
+	{
+		"file": "E:\\Unreal\\Projects\\Samurai\\Source\\Samurai\\Private\\SamuraiGameMode.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\18\\Insiders\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@E:\\Unreal\\Projects\\Samurai\\.vscode\\compileCommands_Default\\Samurai.1.rsp"
+		],
+		"directory": "E:\\Unreal\\UE_5.7\\Engine\\Source"
+	},
+	{
+		"file": "E:\\Unreal\\Projects\\Samurai\\Source\\Samurai\\Private\\SamuraiPlayerController.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\18\\Insiders\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@E:\\Unreal\\Projects\\Samurai\\.vscode\\compileCommands_Default\\Samurai.1.rsp"
+		],
+		"directory": "E:\\Unreal\\UE_5.7\\Engine\\Source"
+	},
+	{
+		"file": "E:\\Unreal\\Projects\\Samurai\\Source\\Samurai\\Private\\WaveGameMode.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\18\\Insiders\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@E:\\Unreal\\Projects\\Samurai\\.vscode\\compileCommands_Default\\Samurai.1.rsp"
+		],
+		"directory": "E:\\Unreal\\UE_5.7\\Engine\\Source"
+	},
+	{
+		"file": "E:\\Unreal\\Projects\\Samurai\\Source\\Samurai\\Private\\WaveSpawner.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\18\\Insiders\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@E:\\Unreal\\Projects\\Samurai\\.vscode\\compileCommands_Default\\Samurai.1.rsp"
+		],
+		"directory": "E:\\Unreal\\UE_5.7\\Engine\\Source"
+	},
+	{
+		"file": "E:\\Unreal\\Projects\\Samurai\\Source\\Samurai\\Public\\AnimNotifyState_MeleeAttack.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\18\\Insiders\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@E:\\Unreal\\Projects\\Samurai\\.vscode\\compileCommands_Default\\Samurai.1.rsp"
+		],
+		"directory": "E:\\Unreal\\UE_5.7\\Engine\\Source"
+	},
+	{
+		"file": "E:\\Unreal\\Projects\\Samurai\\Source\\Samurai\\Public\\AnimNotify_MeleeHit.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\18\\Insiders\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@E:\\Unreal\\Projects\\Samurai\\.vscode\\compileCommands_Default\\Samurai.1.rsp"
+		],
+		"directory": "E:\\Unreal\\UE_5.7\\Engine\\Source"
+	},
+	{
+		"file": "E:\\Unreal\\Projects\\Samurai\\Source\\Samurai\\Public\\BTTask_PerformMeleeAttack.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\18\\Insiders\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@E:\\Unreal\\Projects\\Samurai\\.vscode\\compileCommands_Default\\Samurai.1.rsp"
+		],
+		"directory": "E:\\Unreal\\UE_5.7\\Engine\\Source"
+	},
+	{
+		"file": "E:\\Unreal\\Projects\\Samurai\\Source\\Samurai\\Public\\BaseCharacter.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\18\\Insiders\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@E:\\Unreal\\Projects\\Samurai\\.vscode\\compileCommands_Default\\Samurai.1.rsp"
+		],
+		"directory": "E:\\Unreal\\UE_5.7\\Engine\\Source"
+	},
+	{
+		"file": "E:\\Unreal\\Projects\\Samurai\\Source\\Samurai\\Public\\EnemyCharacter.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\18\\Insiders\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@E:\\Unreal\\Projects\\Samurai\\.vscode\\compileCommands_Default\\Samurai.1.rsp"
+		],
+		"directory": "E:\\Unreal\\UE_5.7\\Engine\\Source"
+	},
+	{
+		"file": "E:\\Unreal\\Projects\\Samurai\\Source\\Samurai\\Public\\MainMenuGameMode.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\18\\Insiders\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@E:\\Unreal\\Projects\\Samurai\\.vscode\\compileCommands_Default\\Samurai.1.rsp"
+		],
+		"directory": "E:\\Unreal\\UE_5.7\\Engine\\Source"
+	},
+	{
+		"file": "E:\\Unreal\\Projects\\Samurai\\Source\\Samurai\\Public\\PlayerCharacter.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\18\\Insiders\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@E:\\Unreal\\Projects\\Samurai\\.vscode\\compileCommands_Default\\Samurai.1.rsp"
+		],
+		"directory": "E:\\Unreal\\UE_5.7\\Engine\\Source"
+	},
+	{
+		"file": "E:\\Unreal\\Projects\\Samurai\\Source\\Samurai\\Public\\PotionPack.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\18\\Insiders\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@E:\\Unreal\\Projects\\Samurai\\.vscode\\compileCommands_Default\\Samurai.1.rsp"
+		],
+		"directory": "E:\\Unreal\\UE_5.7\\Engine\\Source"
+	},
+	{
+		"file": "E:\\Unreal\\Projects\\Samurai\\Source\\Samurai\\Public\\PotionSpawner.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\18\\Insiders\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@E:\\Unreal\\Projects\\Samurai\\.vscode\\compileCommands_Default\\Samurai.1.rsp"
+		],
+		"directory": "E:\\Unreal\\UE_5.7\\Engine\\Source"
+	},
+	{
+		"file": "E:\\Unreal\\Projects\\Samurai\\Source\\Samurai\\Public\\SamuraiAIController.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\18\\Insiders\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@E:\\Unreal\\Projects\\Samurai\\.vscode\\compileCommands_Default\\Samurai.1.rsp"
+		],
+		"directory": "E:\\Unreal\\UE_5.7\\Engine\\Source"
+	},
+	{
+		"file": "E:\\Unreal\\Projects\\Samurai\\Source\\Samurai\\Public\\SamuraiGameMode.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\18\\Insiders\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@E:\\Unreal\\Projects\\Samurai\\.vscode\\compileCommands_Default\\Samurai.1.rsp"
+		],
+		"directory": "E:\\Unreal\\UE_5.7\\Engine\\Source"
+	},
+	{
+		"file": "E:\\Unreal\\Projects\\Samurai\\Source\\Samurai\\Public\\SamuraiPlayerController.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\18\\Insiders\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@E:\\Unreal\\Projects\\Samurai\\.vscode\\compileCommands_Default\\Samurai.1.rsp"
+		],
+		"directory": "E:\\Unreal\\UE_5.7\\Engine\\Source"
+	},
+	{
+		"file": "E:\\Unreal\\Projects\\Samurai\\Source\\Samurai\\Public\\WaveGameMode.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\18\\Insiders\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@E:\\Unreal\\Projects\\Samurai\\.vscode\\compileCommands_Default\\Samurai.1.rsp"
+		],
+		"directory": "E:\\Unreal\\UE_5.7\\Engine\\Source"
+	},
+	{
+		"file": "E:\\Unreal\\Projects\\Samurai\\Source\\Samurai\\Public\\WaveSpawner.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\18\\Insiders\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@E:\\Unreal\\Projects\\Samurai\\.vscode\\compileCommands_Default\\Samurai.1.rsp"
+		],
+		"directory": "E:\\Unreal\\UE_5.7\\Engine\\Source"
+	},
+	{
+		"file": "E:\\Unreal\\Projects\\Samurai\\Source\\Samurai\\Samurai.Build.cs",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\18\\Insiders\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@E:\\Unreal\\Projects\\Samurai\\.vscode\\compileCommands_Default\\Samurai.1.rsp"
+		],
+		"directory": "E:\\Unreal\\UE_5.7\\Engine\\Source"
+	},
+	{
+		"file": "E:\\Unreal\\Projects\\Samurai\\Source\\Samurai\\Samurai.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\18\\Insiders\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@E:\\Unreal\\Projects\\Samurai\\.vscode\\compileCommands_Default\\Samurai.1.rsp"
+		],
+		"directory": "E:\\Unreal\\UE_5.7\\Engine\\Source"
+	},
+	{
+		"file": "E:\\Unreal\\Projects\\Samurai\\Source\\Samurai\\Samurai.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\18\\Insiders\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@E:\\Unreal\\Projects\\Samurai\\.vscode\\compileCommands_Default\\Samurai.1.rsp"
+		],
+		"directory": "E:\\Unreal\\UE_5.7\\Engine\\Source"
+	}
+]
